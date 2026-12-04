@@ -7,7 +7,7 @@ provider "aws" {
 locals {
   name        = "memcached"
   environment = "test"
-  region      = "eu-west-1"
+  region      = "ca-central-1"
 }
 ####----------------------------------------------------------------------------------
 ## A VPC is a virtual network that closely resembles a traditional network that you'd operate in your own data center.
@@ -30,7 +30,7 @@ module "subnets" {
 
   name               = "${local.name}-subnets"
   environment        = local.environment
-  availability_zones = ["eu-west-1a", "eu-west-1b", "eu-west-1c"]
+  availability_zones = ["ca-central-1a", "ca-central-1b", "ca-central-1c"]
   vpc_id             = module.vpc.vpc_id
   type               = "public"
   igw_id             = module.vpc.igw_id

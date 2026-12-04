@@ -7,7 +7,7 @@ provider "aws" {
 locals {
   name        = "valkey"
   environment = "test"
-  region      = "us-east-1"
+  region      = "ca-central-1"
 }
 ####----------------------------------------------------------------------------------
 ## A VPC is a virtual network that closely resembles a traditional network that you'd operate in your own data center.
